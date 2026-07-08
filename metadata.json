@@ -1,0 +1,6 @@
+{
+  "name": "MediGuide AI",
+  "description": "Understand your prescriptions with OCR and AI, explaining dosage, timeline, side effects, and interactions in simple, patient-friendly language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
